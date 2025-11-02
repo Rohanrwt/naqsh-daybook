@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Naqsh Daybook</title>
+    <link rel="stylesheet" href="/frontend/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <form id="formEl">
+        <label for="Name">Enter your Name</label>
+        <input type="text" placeholder="Enter your Name" id="inputEl" />
+        <label for="Date">Enter the Date</label>
+        <input type="date" placeholder="Enter the Date" id="dateEl" />
+        <label for="number">Enter the Amount Paid</label>
+        <input type="number" placeholder="Amount Paid" id="amountEl" />
+        <input type="submit" />
+      </form>
+      <div class="entries">
+        <h3>Daybook Entries</h3>
+        <ul id="entrieslist"></ul>
+      </div>
+    </div>
+    <script src="/frontend/script.js"></script>
+  </body>
+</html>

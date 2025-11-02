@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: gold;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+#formEl {
+  display: flex;
+  background-color: aqua;
+  padding: 40px;
+  flex-direction: column;
+  gap: 20px;
+  width: 400px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 10px;
+  font-size: 16px;
+}
+
+label {
+  font-size: 20px;
+}
+
+.entries {
+  background-color: pink;
+  width: 100vh;
+  padding: 30px;
+  text-align: left;
+  font-size: 20px;
+}
+
+.entrieslist {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* For WebKit-based browsers (Chrome, Safari, Edge, Opera) */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+  -webkit-appearance: none;
+  margin: 0;
+}
+
+/* For Firefox */
+input[type="number"] {
+  -moz-appearance: textfield;
+}
