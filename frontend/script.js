@@ -1,7 +1,7 @@
 const myForm = document.getElementById("formEl");
 const list = document.getElementById("entrieslist");
 
-const daybook = myForm.addEventListener("submit", function (e) {
+myForm.addEventListener("submit", function (e) {
   e.preventDefault();
   const name = document.getElementById("inputEl").value.trim();
   const date = document.getElementById("dateEl").value.trim();
@@ -11,8 +11,4 @@ const daybook = myForm.addEventListener("submit", function (e) {
   li.textContent = `Name: ${name}, Date: ${date}, Amount: ${amount}`;
 
   list.appendChild(li);
-  input.value = "";
 });
-
-localStorage.setItem("daybook", JSON.stringify(daybook));
-JSON.parse(localStorage.getItem("daybook"));
